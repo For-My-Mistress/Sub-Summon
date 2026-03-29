@@ -1,0 +1,15 @@
+{
+    "codeowners": [
+        "For-My-Mistress"
+    ],
+    "config_flow": true,
+    "documentation": "https://github.com/For-My-Mistress/sub-summon",
+    "domain": "sub_summon",
+    "iot_class": "local_push",
+    "issue_tracker": "https://github.com/For-My-Mistress/sub-summon/issues",
+    "loggers": [
+        "custom_components.sub_summon"
+    ],
+    "name": "Sub Summon",
+    "version": "0.1.0"
+}
